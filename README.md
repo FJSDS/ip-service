@@ -1,3 +1,5 @@
+
+
 # ip-service
 提供ip地址地理位置查询
 
@@ -51,7 +53,7 @@ http://ip:25000/?language=cn
       "time_zone": "Asia/Shanghai"
     }
   },
-  "success": "true"
+  "success": true
 }
 ```
 
@@ -67,7 +69,7 @@ http://ip:25000/?language=cn&format=string
     "ip": "118.113.146.10",
     "area": "中国 四川省 成都"
   },
-  "success": "true"
+  "success": true
 }
 ```
 
